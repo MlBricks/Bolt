@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlbricks-bolt"
+version = "1.0.0"
+description = "CUDA-native BOLT causal attention and language models from MLBricks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE"]
+authors = [{name = "MLBRICKS PRIVATE LIMITED"}]
+dependencies = ["torch>=2.7", "triton>=3.3; platform_system == 'Linux' and platform_machine == 'x86_64'"]
+
+[project.optional-dependencies]
+examples = ["transformers>=4.48"]
+test = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/MlBricks/Bolt"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["cuda: requires a CUDA GPU and Triton"]

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, cite MLBricks BOLT and distinguish this implementation from the original BOLT preprint."
+title: "MLBricks BOLT"
+type: software
+version: 1.0.0
+authors:
+  - name: "MLBRICKS PRIVATE LIMITED"
+repository-code: "https://github.com/MlBricks/Bolt"
+references:
+  - type: unpublished
+    title: "BOLT: An Adaptive Vector Query–Enhanced Attention Architecture with a Compact KV Cache"
+    authors:
+      - family-names: Hussain
+        given-names: Zameer
+      - family-names: Hussain
+        given-names: Akhtar
+    year: 2026
